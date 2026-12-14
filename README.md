@@ -22,5 +22,6 @@ Static guides on paying for overseas AI subscriptions from mainland China, and o
 - [Subscription downgraded to free](https://waiav123.github.io/subscription-downgraded-to-free/) — four different causes behind one upgrade prompt.
 - [Gemini region unavailable](https://waiav123.github.io/gemini-region-unavailable/) — three entry points, three different checks.
 - [Who owns my subscription](https://waiav123.github.io/who-owns-my-subscription/) — which party bills, renews, refunds, and holds access
+- [Billing problem, previous purchase](https://waiav123.github.io/billing-problem/) — the same Apple message in German and Brazilian Portuguese: unpaid balance, not an expired card
 
 Each site is self-contained: its own sitemap, self-referencing canonical URLs, no trackers.
