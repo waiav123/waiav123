@@ -23,3 +23,4 @@ Static guides on paying for overseas AI subscriptions from mainland China, and o
 - [Gemini region unavailable](https://waiav123.github.io/gemini-region-unavailable/) — three entry points, three different checks.
 
 Each site is self-contained: its own sitemap, self-referencing canonical URLs, no trackers.
+- [Who owns my subscription](https://waiav123.github.io/who-owns-my-subscription/) — which party bills, renews, refunds, and holds access
