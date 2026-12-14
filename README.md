@@ -21,6 +21,6 @@ Static guides on paying for overseas AI subscriptions from mainland China, and o
 - [Currency not supported](https://waiav123.github.io/currency-not-supported-card/) — why the card is rarely the problem.
 - [Subscription downgraded to free](https://waiav123.github.io/subscription-downgraded-to-free/) — four different causes behind one upgrade prompt.
 - [Gemini region unavailable](https://waiav123.github.io/gemini-region-unavailable/) — three entry points, three different checks.
+- [Who owns my subscription](https://waiav123.github.io/who-owns-my-subscription/) — which party bills, renews, refunds, and holds access
 
 Each site is self-contained: its own sitemap, self-referencing canonical URLs, no trackers.
-- [Who owns my subscription](https://waiav123.github.io/who-owns-my-subscription/) — which party bills, renews, refunds, and holds access
